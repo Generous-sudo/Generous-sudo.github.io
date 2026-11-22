@@ -1,0 +1,84 @@
+:root {
+  --ink: #fff3e4;
+  --muted: #dbc6b0;
+  --navy: #251813;
+  --blue: #e6af76;
+  --cyan: #f3ca9a;
+  --line: #946c4c;
+  --paper: #160f0d;
+}
+
+body {
+  background: var(--paper);
+  isolation: isolate;
+}
+
+body::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  content: "";
+  background:
+    linear-gradient(110deg, #160f0df5, #261711d9 64%, #261711b8),
+    url("assets/city-at-dusk.jpg") center 45% / cover no-repeat;
+}
+
+.site-header {
+  background: #1d1411ed;
+  border-color: #98705066;
+}
+
+.site-header nav a,
+.language {
+  color: var(--ink);
+}
+
+.brand-mark,
+.language {
+  background: #38241b;
+}
+
+main .section,
+.closing {
+  background: transparent;
+  border-top: 1px solid #b68b6255;
+  scroll-margin-top: 76px;
+}
+
+.projects .project-grid {
+  background: #a3765066;
+  border-color: #a3765066;
+  scrollbar-color: #ba895e #291b15;
+}
+
+.project,
+.project.compact {
+  background: #281b16f5;
+}
+
+.project.featured {
+  background: #38271df5;
+}
+
+.project p,
+.project h4,
+.project li {
+  color: #f3dfca;
+}
+
+.education-grid article {
+  border-color: #a3765077;
+  background: #281b16ef;
+}
+
+.education-grid .edu-main {
+  background: #422d20f2;
+}
+
+.education-grid .edu-main .date {
+  color: var(--cyan);
+}
+
+footer {
+  border-top: 1px solid #b68b6255;
+}

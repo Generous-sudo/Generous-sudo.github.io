@@ -1,0 +1,166 @@
+.hero {
+  position: relative;
+  max-width: none;
+  padding: clamp(3rem, 8vw, 7rem) max(1.25rem, calc((100% - 1116px) / 2));
+  scroll-margin-top: 76px;
+  color: #fff5e7;
+  background:
+    linear-gradient(90deg, #160f0d 5%, #160f0d 28%, #160f0df0 43%, #160f0d55 72%, #160f0d20),
+    url("assets/city-at-dusk.jpg?v=2") right 32% / 68% auto no-repeat,
+    #160f0d;
+}
+
+.hero-copy {
+  position: relative;
+}
+
+.hero-tassels {
+  position: absolute;
+  inset: 0 8% auto auto;
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(.8rem, 2.4vw, 2rem);
+  pointer-events: auto;
+  padding: 0 .85rem 2.1rem;
+}
+
+.hero-tassels span {
+  position: relative;
+  display: block;
+  width: 1px;
+  height: clamp(46px, 10vw, 130px);
+  background: linear-gradient(#a57548, #e5b983);
+  transform-origin: top;
+}
+
+.hero-tassels span:nth-child(2) {
+  height: clamp(28px, 6.5vw, 87px);
+}
+
+.hero-tassels span:nth-child(3) {
+  height: clamp(38px, 8.4vw, 110px);
+}
+
+.hero-tassels span::before {
+  position: absolute;
+  z-index: 1;
+  top: calc(100% - 5px);
+  left: 50%;
+  width: 10px;
+  aspect-ratio: 1;
+  content: "";
+  transform: translateX(-50%) rotate(45deg);
+  border: 1px solid #c49460;
+  background: linear-gradient(135deg, #fff0c8, #d7944d 56%, #795134);
+  box-shadow: 0 0 9px #e5ac6355;
+}
+
+.hero-tassels span::after {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 19px;
+  height: 37px;
+  content: "";
+  transform: translateX(-50%);
+  clip-path: polygon(31% 0, 69% 0, 73% 18%, 100% 95%, 50% 100%, 0 95%, 27% 18%);
+  background:
+    linear-gradient(180deg, #eac08b 0 13%, transparent 13%, #4d2b1666),
+    repeating-linear-gradient(90deg, #956036 0 1px, #e7b576 1px 2px, #bd844a 2px 3px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-tassels span {
+    animation: tassel-sway 4.2s ease-in-out both;
+  }
+
+  .hero-tassels span:nth-child(2) {
+    animation-delay: 160ms;
+  }
+
+  .hero-tassels span:nth-child(3) {
+    animation-delay: 300ms;
+  }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .hero-tassels:is(:hover, :active) span {
+    animation: tassel-hover 1.8s ease-in-out infinite;
+  }
+
+  .hero-tassels:is(:hover, :active) span:nth-child(2) {
+    animation-delay: 120ms;
+  }
+
+  .hero-tassels:is(:hover, :active) span:nth-child(3) {
+    animation-delay: 220ms;
+  }
+}
+
+@keyframes tassel-hover {
+  0%, 100% { transform: rotate(0); }
+  30% { transform: rotate(-10deg); }
+  72% { transform: rotate(6deg); }
+}
+
+@keyframes tassel-sway {
+  0% { transform: rotate(-10deg); }
+  25% { transform: rotate(7deg); }
+  50% { transform: rotate(-4deg); }
+  75% { transform: rotate(2deg); }
+  100% { transform: rotate(0); }
+}
+
+.hero-affiliation {
+  margin: 1.25rem 0 0;
+  font-weight: 700;
+}
+
+.hero .lead {
+  margin-top: 1.3rem;
+  font-size: 1.05rem;
+  color: #f0dfcd;
+}
+
+.hero-courses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .85rem;
+  margin: 1.6rem 0 0;
+  padding-top: .85rem;
+  border-top: 1px solid #dfcdb8;
+  font-size: .94rem;
+}
+
+.hero-courses strong {
+  color: #f0be86;
+}
+
+.hero .primary {
+  background: #e6af76;
+  color: #27180e;
+}
+
+.hero .secondary {
+  background: #211713;
+  border-color: #a77552;
+}
+
+@media (max-width: 820px) {
+  .hero-tassels {
+    right: 7%;
+    opacity: .58;
+  }
+  .hero {
+    gap: 2.5rem;
+    background:
+      linear-gradient(180deg, #160f0d 0%, #160f0d 51%, #160f0de8 62%, #160f0d29 91%),
+      url("assets/city-at-dusk.jpg?v=2") center bottom / 100% auto no-repeat,
+      #160f0d;
+  }
+
+  .hero-copy {
+    display: block;
+  }
+
+}
