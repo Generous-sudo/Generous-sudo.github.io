@@ -82,3 +82,53 @@ main .section,
 footer {
   border-top: 1px solid #b68b6255;
 }
+
+.projects .workbench-project {
+  gap: 1rem;
+  scroll-margin-top: 92px;
+}
+
+.workbench-project h3 {
+  margin-top: .4rem;
+  font-size: clamp(1.35rem, 2.6vw, 1.8rem);
+  line-height: 1.35;
+}
+
+.workbench-project h3 + p {
+  margin: .65rem 0 0;
+}
+
+.workbench-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #a3765077;
+  border-radius: 12px;
+}
+
+.workbench-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .75rem 1rem;
+}
+
+.workbench-actions .project-account {
+  margin: 0;
+}
+
+.workbench-button {
+  background: var(--cyan);
+  color: var(--paper);
+  font-size: .95rem;
+}
+
+.workbench-button:hover {
+  background: #ffe0b8;
+}
+
+.workbench-project .workbench-access {
+  margin: .35rem 0 0;
+  color: var(--muted);
+  font-size: .85rem;
+}
